@@ -1,4 +1,4 @@
-# Hi, I'm Muhammad Taimoor 
+# Hi, I'm Muhammad Taimoor
 ### Frontend & Shopify Developer | React / Next.js | Liquid • Theme Customization • Bug Fixing
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-taimoor-jamali-1a2342266) 
@@ -9,27 +9,27 @@
 ## Skills & Technologies
 | Frontend | Backend | Shopify | Tools |
 |----------|---------|---------|-------|
-| ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white) | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) | ![Shopify](https://img.shields.io/badge/Shopify-95BF47?style=for-the-badge&logo=shopify&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
-| Next.js | Express.js | Liquid | GitHub |
-| JavaScript (ES6+) | MongoDB | Theme Customization | VS Code |
-| HTML5 / CSS3 |  | Bug Fixing | Tailwind CSS |
-| Responsive UI |  | Store Design | Performance Optimization |
+| React • Next.js | Node.js • Express.js | Liquid • Theme Customization | Git • GitHub |
+| JavaScript (ES6+) | MongoDB • REST APIs | Bug Fixing • Store Design | VS Code |
+| HTML5 / CSS3 | Authentication (JWT) | Custom Sections | Tailwind CSS |
+| Responsive UI | CRUD Operations | Shopify Store Setup | Performance Optimization |
 
 ---
 
 ## What I Do
-I build **clean, responsive, and high-performance web interfaces** using React and Next.js.  
-I also specialize in **Shopify customization, theme fixes, and full store design** for businesses looking to improve their online stores.
+I build clean, responsive, and user-friendly web interfaces using React and Next.js.  
+I also work as a Shopify developer, focusing on theme customization, bug fixing, store design, and Liquid-based modifications.  
+Additionally, I am expanding my backend development skills to become a full-stack developer.
 
 ---
 
 ## Featured Projects
-| Project | Description | Demo / Repo |
-|---------|-------------|-------------|
-| **megaBlog** | React/Next.js blog with responsive layout | ![Demo]()/ [Repo](https://github.com/M-Taimoor00782/megaBlog) |
-| **tainda** | Shopify theme customization & bug fixes | ![Demo](https://via.placeholder.com/150) / [Repo](https://github.com/M-Taimoor00782/tainda) |
-| **Headphone Project** | Shopify store design & custom sections | ![Demo](https://via.placeholder.com/150) / [Repo](https://github.com/M-Taimoor00782/headphone) |
 
+| Project | Description | Tech Stack | Live Demo | Repository |
+|--------|-------------|------------|-----------|------------|
+| **MegaBlog** | A modern, responsive blog application with authentication and CMS features | React.js • Appwrite Backend • CSS | https://mega-blog-x.vercel.app | https://github.com/M-Taimoor00782/MegaBlog |
+| **Tainda Store** | A custom frontend e-commerce layout built purely for practice and UI improvement| HTML • CSS • JavaScript | https://tainda-e-commmerce-store.vercel.app | https://github.com/M-Taimoor00782/Tainda-E-commmerce-Store |
+| **Headphone Landing Page** | A clean and high-quality landing page with modern UI components | HTML • Tailwind CSS • JavaScript | https://headphone-landing-page-five.vercel.app | https://github.com/M-Taimoor00782/Headphone-landing-page |
 
 ---
 
@@ -41,4 +41,4 @@ I also specialize in **Shopify customization, theme fixes, and full store design
 ## Contact
 - **LinkedIn:** [M-Taimoor Jamali](https://www.linkedin.com/in/m-taimoor-jamali-1a2342266)  
 - **GitHub:** [M-Taimoor00782](https://github.com/M-Taimoor00782)  
-- **Email:** mtaimoorjamali82@gmail.com
+- **Email:** mtaimoorjamali82@gmail.com  
