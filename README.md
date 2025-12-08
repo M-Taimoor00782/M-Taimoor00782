@@ -29,7 +29,7 @@ Additionally, I am expanding my backend development skills to become a full-stac
 
 | Project | Description | Tech Stack | Live | Code |
 |--------|-------------|------------|------|------|
-| **MegaBlog** | A full-featured blog platform with user authentication, content management capabilities, and a clean interface. | React.js • Appwrite • CSS | Live ↗ | Code ↗ |
+| **MegaBlog** | A full-featured blog platform with user authentication, content management capabilities, and a clean interface. | React.js • Appwrite • Tailwind Css | Live ↗ | Code ↗ |
 | **Tainda Store** | Custom e-commerce frontend built to practice UI/UX layout and responsive design. | HTML • CSS • JavaScript | Live ↗ | Code ↗ |
 | **Headphone Landing Page** | A sleek, responsive landing page highlighting a product with modern UI and smooth interactions. | HTML • Tailwind CSS • JavaScript | Live ↗ | Code ↗ |
 
