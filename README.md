@@ -41,4 +41,4 @@ I also specialize in **Shopify customization, theme fixes, and full store design
 ## Contact
 - **LinkedIn:** [M-Taimoor Jamali](https://www.linkedin.com/in/m-taimoor-jamali-1a2342266)  
 - **GitHub:** [M-Taimoor00782](https://github.com/M-Taimoor00782)  
-- **Email:** (mtaimoorjamali82@gmail.com)
+- **Email:** mtaimoorjamali82@gmail.com
