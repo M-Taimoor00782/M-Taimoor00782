@@ -12,8 +12,8 @@
 |----------|---------|---------|-------|
 | React • Next.js | Node.js • Express.js | Liquid • Theme Customization | Git • GitHub |
 | JavaScript (ES6+) | MongoDB • REST APIs | Bug Fixing • Store Design | VS Code |
-| HTML5 / CSS3 | Authentication (JWT) | Custom Sections | Tailwind CSS |
-| Responsive UI | CRUD Operations | Shopify Store Setup | Performance Optimization |
+| HTML5 • CSS3 | JWT Authentication | Custom Sections | Tailwind CSS |
+| Responsive UI/UX | CRUD Operations | Store Setup & Optimization | Performance Optimization |
 
 ---
 
@@ -27,11 +27,11 @@ Additionally, I am expanding my backend development skills to become a full-stac
 
 ## Featured Projects
 
-| Project | Description | Tech Stack | Live Demo | Repository |
-|--------|-------------|------------|-----------|------------|
-| **MegaBlog** | A modern, responsive blog application with authentication and CMS features | React.js • Appwrite Backend • CSS | https://mega-blog-x.vercel.app | https://github.com/M-Taimoor00782/MegaBlog |
-| **Tainda Store** | A custom frontend e-commerce layout built purely for practice and UI improvement | HTML • CSS • JavaScript | https://tainda-e-commmerce-store.vercel.app | https://github.com/M-Taimoor00782/Tainda-E-commmerce-Store |
-| **Headphone Landing Page** | A clean and high-quality landing page with modern UI components | HTML • Tailwind CSS • JavaScript | https://headphone-landing-page-five.vercel.app | https://github.com/M-Taimoor00782/Headphone-landing-page |
+| Project | Description | Tech Stack | Live | Code |
+|--------|-------------|------------|------|------|
+| **MegaBlog** | A full-featured blog platform with user authentication, content management capabilities, and a clean interface. | React.js • Appwrite • CSS | Live ↗ | Code ↗ |
+| **Tainda Store** | Custom e-commerce frontend built to practice UI/UX layout and responsive design. | HTML • CSS • JavaScript | Live ↗ | Code ↗ |
+| **Headphone Landing Page** | A sleek, responsive landing page highlighting a product with modern UI and smooth interactions. | HTML • Tailwind CSS • JavaScript | Live ↗ | Code ↗ |
 
 ---
 
