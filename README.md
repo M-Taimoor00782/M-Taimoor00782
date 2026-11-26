@@ -37,7 +37,8 @@ I build responsive websites, custom Shopify storefronts, and interactive experie
 | --- | --- | --- |
 | **MegaBlog** | React, Appwrite, Tailwind CSS | [Live](https://mega-blog-hffr.vercel.app/) · [Code](https://github.com/M-Taimoor00782/MegaBlog) |
 | **Headphone Landing Page** | HTML, Tailwind CSS, JavaScript | [Live](https://headphone-landing-page-five.vercel.app/) · [Code](https://github.com/M-Taimoor00782/Headphone-landing-page) |
-| **Aural Forge** *(in development)* | Next.js, React Three Fiber, Three.js, GSAP | [Code](https://github.com/M-Taimoor00782/aural-forge) |
+| **Aural Forge** | Next.js, React Three Fiber, Three.js, GSAP | [Live](https://aural-forge-henna.vercel.app/) · [Code](https://github.com/M-Taimoor00782/aural-forge) |
+
 
 ## Currently Building
 
